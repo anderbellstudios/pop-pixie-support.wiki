@@ -8,7 +8,7 @@ _This guide assumes the use of Windows Defender. If you're using a different ant
 
 Some web browsers will prevent you from downloading anything they think is a virus. In some cases, this can be impossible to bypass without [[temporarily disabling your antivirus|Temporarily-disable-Windows-Defender]]. If these steps don't work for you, or if you're using a browser not listed here, we recommend using [Mozilla Firefox](https://www.mozilla.org/firefox/new/).
 
-## [[Google Chrome|Download-Pop-Pixie-with-Chrome]]
+### [[Google Chrome|Download-Pop-Pixie-with-Chrome]]
 
 If, when you try to download Pop Pixie, Chrome shows the message "**Failed - Virus detected**", follow these steps to download Pop Pixie anyway.
 
@@ -16,7 +16,7 @@ If, when you try to download Pop Pixie, Chrome shows the message "**Failed - Vir
 
 [[More information|Download-Pop-Pixie-with-Chrome]]
 
-## [[Microsoft Edge|Download-Pop-Pixie-with-Edge]]
+### [[Microsoft Edge|Download-Pop-Pixie-with-Edge]]
 
 If, when you try to download Pop Pixie, Edge shows a yellow warning triangle over the downloads icon, follow these steps to download Pop Pixie anyway.
 
@@ -24,7 +24,7 @@ If, when you try to download Pop Pixie, Edge shows a yellow warning triangle ove
 
 [[More information|Download-Pop-Pixie-with-Edge]]
 
-# [[Windows says Pop Pixie is an unrecognised or malicious file]]
+## [[Windows says Pop Pixie is an unrecognised or malicious file]]
 
 Windows may ask you if you're sure you want to run Pop Pixie. The button to run the application anyway is usually hidden behind "**More info**". Follow these steps to run Pop Pixie anyway.
 
