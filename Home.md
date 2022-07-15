@@ -10,4 +10,4 @@ While Pop Pixie will never (intentionally) harm your computer, some antivirus pr
 
 _This guide assumes the use of Windows Defender. If you're using a different antivirus provider, check that provider's website for instructions on running incorrectly flagged applications._
 
-[[How to fix it|Windows-thinks-Pop-Pixie-is-a-virus]]
+[[More information|Windows-thinks-Pop-Pixie-is-a-virus]]
