@@ -1,0 +1,1 @@
+If you get stuck, [email us](mailto:team@mousetrapped.co.uk) or ask for help on [Discord](#). (TODO: Add Discord link)
