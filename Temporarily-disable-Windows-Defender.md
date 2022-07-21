@@ -1,5 +1,3 @@
-# Temporarily disable Windows Defender
-
 If all else fails, follow these steps to temporarily disable Windows Defender.
 
 ## 1. Go to Windows Security > Virus & threat protection
