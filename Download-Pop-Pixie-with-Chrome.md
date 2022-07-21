@@ -1,5 +1,3 @@
-# Download Pop Pixie with Chrome
-
 ![Chrome says: Failed - Virus detected](https://github.com/anderbellstudios/pop-pixie-support/blob/main/images/chrome-virus-detected.png?raw=true)
 
 When you download Pop Pixie with Google Chrome, Windows Defender may incorrectly flag Pop Pixie as a virus and prevent Chrome from downloading it. To fix this, follow these instructions to **tell Windows Defender that Pop Pixie is safe**. If this doesn't work, try [[temporarily disabling your antivirus|Temporarily-disable-Windows-Defender]].
