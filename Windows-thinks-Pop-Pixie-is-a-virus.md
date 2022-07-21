@@ -1,5 +1,3 @@
-# Windows thinks Pop Pixie is a virus
-
 **⬇️ Scroll down until you see a screenshot that matches your problem**
 
 While Pop Pixie will never (intentionally) harm your computer, some antivirus programs (including Windows Defender) may incorrectly flag Pop Pixie as a virus. If this happens, follow these instructions to run Pop Pixie anyway.
