@@ -1,5 +1,3 @@
-# Download Pop Pixie with Edge
-
 <img alt="Edge says: Install Pop Pixie.exe was blocked as unsafe by Microsoft Defender SmartScreen" src="https://github.com/anderbellstudios/pop-pixie-support/blob/main/images/edge-blocked-as-unsafe.png?raw=true" height="300">
 
 When you download Pop Pixie with Edge, Windows Defender may incorrectly flag Pop Pixie as a virus and prevent Edge from downloading it. To fix this, follow these instructions.
