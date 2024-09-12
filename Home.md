@@ -1,4 +1,4 @@
-If you're having trouble installing, running or playing Pop Pixie, check here for answers. If you don't find what you're looking for, [email us](mailto:team@mousetrapped.co.uk) or ask for help on [Discord](#). (TODO: Add Discord link)
+If you're having trouble installing, running or playing Pop Pixie, check here for answers. If you don't find what you're looking for, [email us](mailto:team@mousetrapped.co.uk) or ask for help on [Discord](https://discord.gg/5fHpe4S).
 
 ## Common problems
 
