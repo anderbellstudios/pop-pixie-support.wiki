@@ -1,1 +1,1 @@
-If you get stuck, [email us](mailto:team@mousetrapped.co.uk) or ask for help on [Discord](https://discord.gg/5fHpe4S).
+If you get stuck, [email us](mailto:support@anderbell.studio) or ask for help on [Discord](https://discord.gg/5fHpe4S).
